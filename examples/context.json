@@ -1,0 +1,14 @@
+{
+  "allowed_paths": [
+    "src/**"
+  ],
+  "expected_literals": [
+    "1h30m",
+    "5400",
+    "86400"
+  ],
+  "known_files": [
+    "src/durations.py",
+    "tests/test_durations.py"
+  ]
+}
